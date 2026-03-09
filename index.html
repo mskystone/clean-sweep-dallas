@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clean Sweep Dallas | Residential Cleaning Service</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Poppins', sans-serif; color: #1e3a5f; background: #fff; }
+
+  .demo-banner {
+    background: #00897b;
+    color: #fff;
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  .demo-banner a { color: #fff; text-decoration: underline; }
+
+  nav {
+    background: #fff;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(0,137,123,0.1);
+  }
+  .logo { font-size: 24px; font-weight: 800; color: #00897b; }
+  .logo span { color: #1e3a5f; }
+  .nav-links a { color: #888; text-decoration: none; margin-left: 28px; font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; }
+  .nav-links a:hover { color: #00897b; }
+
+  .hero {
+    background: linear-gradient(160deg, #e0f2f1 0%, #b2dfdb 50%, #80cbc4 100%);
+    padding: 100px 40px;
+    text-align: center;
+  }
+  .hero-tag { font-size: 13px; font-weight: 700; color: #00695c; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 20px; }
+  .hero h1 { font-size: 58px; font-weight: 800; color: #1e3a5f; line-height: 1.1; margin-bottom: 16px; }
+  .hero h1 span { color: #00897b; }
+  .hero-sub { font-size: 18px; color: #37474f; max-width: 560px; margin: 0 auto 40px; line-height: 1.7; font-weight: 400; }
+  .cta-row { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+  .btn-teal { background: #00897b; color: #fff; padding: 14px 40px; font-size: 16px; font-weight: 700; text-decoration: none; border-radius: 4px; }
+  .btn-teal:hover { background: #00695c; }
+  .btn-outline { background: transparent; color: #00897b; padding: 14px 40px; font-size: 16px; font-weight: 700; text-decoration: none; border-radius: 4px; border: 2px solid #00897b; }
+
+  .features-bar {
+    background: #1e3a5f;
+    padding: 28px 40px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+  }
+  .feature { text-align: center; color: #fff; }
+  .feature-icon { font-size: 24px; margin-bottom: 6px; }
+  .feature-text { font-size: 13px; font-weight: 600; color: #b2dfdb; }
+
+  .services {
+    background: #f5fffe;
+    padding: 80px 40px;
+    text-align: center;
+  }
+  .services h2 { font-size: 40px; font-weight: 800; color: #1e3a5f; margin-bottom: 8px; }
+  .teal-line { width: 60px; height: 4px; background: #00897b; margin: 0 auto 48px; border-radius: 4px; }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; max-width: 980px; margin: 0 auto; }
+  .service-card { background: #fff; padding: 32px 24px; border-radius: 8px; text-align: left; border: 1px solid #b2dfdb; }
+  .service-card:hover { border-color: #00897b; box-shadow: 0 4px 16px rgba(0,137,123,0.12); }
+  .service-icon { font-size: 32px; margin-bottom: 12px; }
+  .service-card h3 { font-size: 18px; font-weight: 700; color: #00695c; margin-bottom: 8px; }
+  .service-card p { font-size: 14px; color: #555; line-height: 1.6; }
+
+  .about {
+    background: #00897b;
+    color: #fff;
+    padding: 80px 40px;
+    text-align: center;
+  }
+  .about h2 { font-size: 40px; font-weight: 800; margin-bottom: 20px; }
+  .about p { font-size: 17px; max-width: 640px; margin: 0 auto 16px; line-height: 1.8; opacity: 0.92; font-weight: 400; }
+
+  .checklist {
+    background: #fff;
+    padding: 80px 40px;
+    text-align: center;
+  }
+  .checklist h2 { font-size: 40px; font-weight: 800; color: #1e3a5f; margin-bottom: 48px; }
+  .check-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; max-width: 900px; margin: 0 auto; text-align: left; }
+  .check-item { display: flex; align-items: center; gap: 12px; font-size: 15px; color: #37474f; font-weight: 500; padding: 8px; }
+  .check-mark { color: #00897b; font-size: 18px; flex-shrink: 0; }
+
+  .contact {
+    background: #e0f2f1;
+    padding: 80px 40px;
+    text-align: center;
+  }
+  .contact h2 { font-size: 40px; font-weight: 800; color: #1e3a5f; margin-bottom: 8px; }
+  .contact-sub { color: #666; margin-bottom: 48px; }
+  .contact-grid { display: flex; justify-content: center; gap: 60px; flex-wrap: wrap; margin-bottom: 40px; }
+  .contact-item .label { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #00897b; margin-bottom: 8px; font-weight: 700; }
+  .contact-item .value { font-size: 16px; color: #1e3a5f; font-weight: 600; }
+
+  footer { background: #1e3a5f; color: #80cbc4; text-align: center; padding: 24px; font-size: 13px; }
+
+  @media (max-width: 768px) {
+    .hero h1 { font-size: 36px; }
+    .features-bar { gap: 32px; }
+    .contact-grid { flex-direction: column; gap: 24px; }
+    nav { flex-direction: column; gap: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-banner">
+  🧹 WEBSITE PREVIEW — Contact <a href="mailto:morgan@skystonedigital.com">morgan@skystonedigital.com</a> to claim this site
+</div>
+
+<nav>
+  <div class="logo">Clean <span>Sweep</span> Dallas</div>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Book Now</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <p class="hero-tag">🧹 Serving North Dallas & DFW</p>
+  <h1>A Cleaner Home.<br><span>Every Single Time.</span></h1>
+  <p class="hero-sub">Reliable, thorough residential cleaning service you can count on. We treat your home like it's our own — because it matters to us too.</p>
+  <div class="cta-row">
+    <a href="#contact" class="btn-teal">Book a Cleaning</a>
+    <a href="#services" class="btn-outline">Our Services</a>
+  </div>
+</section>
+
+<div class="features-bar">
+  <div class="feature"><div class="feature-icon">✅</div><div class="feature-text">Background Checked</div></div>
+  <div class="feature"><div class="feature-icon">🌿</div><div class="feature-text">Eco-Friendly Products</div></div>
+  <div class="feature"><div class="feature-icon">🔒</div><div class="feature-text">Fully Insured</div></div>
+  <div class="feature"><div class="feature-icon">⭐</div><div class="feature-text">5-Star Rated</div></div>
+</div>
+
+<section class="services" id="services">
+  <h2>Cleaning Services</h2>
+  <div class="teal-line"></div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🏠</div>
+      <h3>Standard Cleaning</h3>
+      <p>Weekly, bi-weekly, or monthly recurring service to keep your home consistently fresh.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">✨</div>
+      <h3>Deep Cleaning</h3>
+      <p>Top-to-bottom scrub of every surface, corner, and appliance for a thorough reset.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📦</div>
+      <h3>Move In / Move Out</h3>
+      <p>Leave your old place spotless or arrive to a perfectly clean new home.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🎉</div>
+      <h3>Post-Event Cleanup</h3>
+      <p>After parties, gatherings, or holidays — we restore your home to perfect order.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏢</div>
+      <h3>Office Cleaning</h3>
+      <p>Keep your small office or studio clean and professional with regular service.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌱</div>
+      <h3>Green Cleaning</h3>
+      <p>All-natural, pet and child-safe cleaning products available on request.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>About Clean Sweep Dallas</h2>
+  <p>Angela started Clean Sweep after years of working for cleaning franchises that cut corners and rushed clients. She launched her own service to do things right — every time, with no shortcuts.</p>
+  <p>Now serving North Dallas and surrounding neighborhoods, Angela's team is background-checked, consistent, and genuinely cares about the homes they clean. Your home isn't just a job — it's a trust.</p>
+</section>
+
+<section class="checklist">
+  <h2>Every Standard Clean Includes</h2>
+  <div class="check-grid">
+    <div class="check-item"><span class="check-mark">✓</span> Kitchen counters & appliance exteriors</div>
+    <div class="check-item"><span class="check-mark">✓</span> Bathrooms scrubbed & sanitized</div>
+    <div class="check-item"><span class="check-mark">✓</span> Vacuuming all carpets & rugs</div>
+    <div class="check-item"><span class="check-mark">✓</span> Mopping all hard floors</div>
+    <div class="check-item"><span class="check-mark">✓</span> Dusting surfaces & baseboards</div>
+    <div class="check-item"><span class="check-mark">✓</span> Mirrors & glass cleaned</div>
+    <div class="check-item"><span class="check-mark">✓</span> Trash emptied & bags replaced</div>
+    <div class="check-item"><span class="check-mark">✓</span> Beds made (linens changed if requested)</div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Book Your Cleaning</h2>
+  <p class="contact-sub">Call, text, or email — we get back to you fast</p>
+  <div class="contact-grid">
+    <div class="contact-item">
+      <div class="label">Phone / Text</div>
+      <div class="value">(214) 555-0762</div>
+    </div>
+    <div class="contact-item">
+      <div class="label">Email</div>
+      <div class="value">cleansweepDallas@gmail.com</div>
+    </div>
+    <div class="contact-item">
+      <div class="label">Service Area</div>
+      <div class="value">North Dallas, TX & DFW</div>
+    </div>
+    <div class="contact-item">
+      <div class="label">Hours</div>
+      <div class="value">Mon–Sat: 8am – 6pm</div>
+    </div>
+  </div>
+  <a href="tel:2145550762" class="btn-teal">Book a Cleaning</a>
+</section>
+
+<footer>
+  &copy; 2026 Clean Sweep Dallas · North Dallas, TX · cleansweepDallas@gmail.com
+</footer>
+
+</body>
+</html>
